@@ -1,0 +1,115 @@
+{
+  "path": "/asistencia-tecnica",
+  "updated": "2026-12-22",
+  "template": "page",
+  "order": 3,
+  "published": true,
+  "hero": {
+    "image": "/assets/img/terra-infrastructure-hero.webp"
+  },
+  "i18n": {
+    "es": {
+      "title": "Asistencia técnica",
+      "navTitle": "Asistencia técnica",
+      "h1": "Asistencia técnica",
+      "description": "Asistencia técnica para equipos de perforación, bombeo y jet grouting: elección del equipo, puesta en marcha, mantenimiento y recambios.",
+      "published": true,
+      "tags": [
+        "asistencia técnica",
+        "servicio",
+        "mantenimiento",
+        "reparación",
+        "recambios",
+        "repuestos",
+        "formación"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "html": "<em>[Texto provisional: confirmar los servicios que se ofrecen.]</em>"
+        },
+        {
+          "type": "text",
+          "html": "Le acompañamos antes y después de la compra. Cuéntenos qué máquina tiene y qué necesita."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "En qué podemos ayudarle"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Elección del equipo y del utillaje para cada obra",
+            "Puesta en marcha y formación de operarios",
+            "Mantenimiento y reparaciones",
+            "Recambios y consumibles",
+            "Consultas técnicas durante la obra"
+          ]
+        },
+        {
+          "type": "contact"
+        },
+        {
+          "type": "cta",
+          "title": "¿Tiene una máquina parada?",
+          "text": "Escríbanos o llámenos y le orientamos.",
+          "button": "Contáctenos",
+          "href": "/contacto"
+        }
+      ]
+    },
+    "en": {
+      "title": "Technical assistance",
+      "navTitle": "Technical help",
+      "h1": "Technical assistance",
+      "description": "Technical assistance for drilling, pumping and jet grouting equipment: selection, commissioning, maintenance and spare parts.",
+      "published": true,
+      "tags": [
+        "technical assistance",
+        "service",
+        "maintenance",
+        "repair",
+        "spare parts",
+        "training"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "html": "<em>[Placeholder text: confirm which services are offered.]</em>"
+        },
+        {
+          "type": "text",
+          "html": "We support you before and after the purchase. Tell us which machine you have and what you need."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How we can help"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Choosing the equipment and tooling for each job",
+            "Commissioning and operator training",
+            "Maintenance and repairs",
+            "Spare parts and consumables",
+            "Technical questions while the job is running"
+          ]
+        },
+        {
+          "type": "contact"
+        },
+        {
+          "type": "cta",
+          "title": "Is a machine standing still?",
+          "text": "Write or call and we will point you in the right direction.",
+          "button": "Contact us",
+          "href": "/contacto"
+        }
+      ]
+    }
+  }
+}

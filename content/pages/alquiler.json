@@ -1,0 +1,76 @@
+{
+  "path": "/alquiler",
+  "updated": "2026-12-22",
+  "template": "page",
+  "order": 3,
+  "published": true,
+  "i18n": {
+    "es": {
+      "title": "Alquiler de maquinaria",
+      "navTitle": "Alquiler",
+      "h1": "Alquiler de maquinaria",
+      "description": "Alquiler de perforadoras, compresores, equipos de inyección, bombas, excavadoras y grúas. Consulte peso y potencia de cada modelo.",
+      "published": true,
+      "tags": [
+        "alquiler",
+        "alquiler de perforadoras",
+        "compresor",
+        "inyección",
+        "bomba",
+        "excavadora",
+        "grúa"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "html": "Perforadoras, compresores, equipos de inyección y maquinaria auxiliar en alquiler. La disponibilidad y las condiciones se confirman al solicitar cada equipo."
+        },
+        {
+          "type": "equipment",
+          "list": "rental"
+        },
+        {
+          "type": "cta",
+          "title": "¿No encuentra lo que necesita?",
+          "text": "Cuéntenos el trabajo y las fechas y le proponemos un equipo.",
+          "button": "Contáctenos",
+          "href": "/contacto"
+        }
+      ]
+    },
+    "en": {
+      "title": "Equipment rental",
+      "navTitle": "Rental",
+      "h1": "Equipment rental",
+      "description": "Rental of drilling rigs, compressors, grouting equipment, pumps, excavators and cranes. Weight and power for each model.",
+      "published": true,
+      "tags": [
+        "rental",
+        "hire",
+        "drill rig rental",
+        "compressor",
+        "grouting",
+        "pump",
+        "excavator",
+        "crane"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "html": "Drilling rigs, compressors, grouting units and auxiliary machinery for rent. Availability and terms are confirmed when you ask for a machine."
+        },
+        {
+          "type": "equipment",
+          "list": "rental"
+        },
+        {
+          "type": "cta",
+          "title": "Cannot find what you need?",
+          "text": "Tell us the job and the dates and we will suggest a machine.",
+          "button": "Contact us",
+          "href": "/contacto"
+        }
+      ]
+    }
+  }
+}

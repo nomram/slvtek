@@ -15,6 +15,14 @@
       "blocks": [
         {
           "type": "image",
+          "src": "/assets/img/logo-terra-infrastructure.webp",
+          "alt": "Terra Infrastructure logotipo",
+          "href": "/productos/terra-infrastructure",
+          "width": 187,
+          "height": 128
+        },
+        {
+          "type": "image",
           "alt": "VibroDrill VD100",
           "width": 549,
           "height": 500,
@@ -136,6 +144,14 @@
       "h1": "VibroDrill VD100",
       "description": "VibroDrill combines rotation with controlled vibration to drive the drill efficiently through difficult soil layers. It is used for foundation work and…",
       "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/img/logo-terra-infrastructure.webp",
+          "alt": "Terra Infrastructure logo",
+          "href": "/productos/terra-infrastructure",
+          "width": 187,
+          "height": 128
+        },
         {
           "type": "image",
           "alt": "VibroDrill VD100",

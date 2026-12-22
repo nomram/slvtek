@@ -1,0 +1,68 @@
+﻿estado;categoria;fabricante;modelo;peso;potencia;nota_es;nota_en;foto
+disponible;perforacion;Beretta;GT15;2850 kg;36 kW;;;rent-beretta-gt15.webp
+disponible;perforacion;Beretta;T21 / T21-R;771 kg;14 kW;;;rent-beretta-t21-t21-r.webp
+disponible;perforacion;Beretta;T28;3000-3500 kg;44 kW;;;rent-beretta-t28.webp
+disponible;perforacion;Beretta;T28/2;3000-3500 kg;44 kW;;;rent-beretta-t28-2.webp
+disponible;perforacion;Beretta;T38;4200-4700 kg;55 kW;;;rent-beretta-t38.webp
+disponible;perforacion;Beretta;TJ38;2200 kg;55 kW;;;rent-beretta-tj38.webp
+disponible;perforacion;Beretta;T43-2;4200-4500 kg;55 kW;;;rent-beretta-t43-2.webp
+disponible;perforacion;Beretta;T43-R;2200 kg;55 kW;;;rent-beretta-t43-r.webp
+disponible;perforacion;Beretta;T46/S2;4600-5400 kg;55 kW;;;rent-beretta-t46-s2.webp
+disponible;perforacion;Casagrande;B175 XP-2;44 t;209 kW;;;rent-casagrande-b175-xp-2.webp
+disponible;perforacion;Casagrande;B200 XP-2;65 t;246 kW;;;rent-casagrande-b200-xp-2.webp
+disponible;perforacion;Casagrande;C4 XP/2;;100 kW;;;rent-casagrande-c4-xp-2.webp
+disponible;perforacion;Casagrande;C6 XP/2;;140 kW;;;rent-casagrande-c6-xp-2.webp
+disponible;perforacion;Casagrande;C6 XP/2 Plus DH;;168 kW;;;rent-casagrande-c6-xp-2-plus-dh.webp
+disponible;perforacion;Casagrande;C6T XP/2 Tunneling;;140 kW;;;rent-casagrande-c6t-xp-2-tunneling.webp
+disponible;perforacion;Casagrande;C9 XP/2;;209 kW;;;rent-casagrande-c9-xp-2.webp
+disponible;perforacion;Casagrande;C20;;209 kW;;;rent-casagrande-c20.webp
+disponible;perforacion;Comacchio;CH 150;15300 kg;54 kW;;;rent-comacchio-ch-150.webp
+disponible;perforacion;Comacchio;CH 450;44800 kg;201 kW;;;rent-comacchio-ch-450.webp
+disponible;perforacion;Comacchio;CH 650;65000 kg;240 kW;;;rent-comacchio-ch-650.webp
+disponible;perforacion;Comacchio;GEO 305;3500-4000 kg;55,4 kW;;;rent-comacchio-geo-305.webp
+disponible;perforacion;Comacchio;MC 3;3500-4000 kg;55,4 kW;;;rent-comacchio-mc-3.webp
+disponible;perforacion;Comacchio;MC 4D;4600-5200 kg;55,4 kW;;;rent-comacchio-mc-4d.webp
+disponible;perforacion;Comacchio;MC 5 LR;7000-8000 kg;75 kW;;;rent-comacchio-mc-5-lr.webp
+disponible;perforacion;Comacchio;MC 6 S;6200-6800 kg;100 kW;;;rent-comacchio-mc-6-s.webp
+disponible;perforacion;Comacchio;MC 8;8200-8900 kg;100 kW;;;rent-comacchio-mc-8.webp
+disponible;perforacion;Comacchio;MC 9;9500-10000 kg;100 kW;;;rent-comacchio-mc-9.webp
+disponible;perforacion;Comacchio;MC 9 LR;9500-10000 kg;97-100 kW;;;rent-comacchio-mc-9-lr.webp
+disponible;perforacion;Comacchio;MC 12;9500-10000 kg;100 kW;;;rent-comacchio-mc-12.webp
+disponible;perforacion;Comacchio;MC 15;14000-16000 kg;119 kW;;;rent-comacchio-mc-15.webp
+disponible;perforacion;Comacchio;MC 15 P;14000-16000 kg;119 kW;;;rent-comacchio-mc-15-p.webp
+disponible;perforacion;Comacchio;MC 15 TX;14000-16000 kg;119 kW;;;rent-comacchio-mc-15-tx.webp
+disponible;perforacion;Comacchio;MC 22;22000-24000 kg;160 kW;;;rent-comacchio-mc-22.webp
+disponible;perforacion;Comacchio;MC 30;33000-38000 kg;188-225 kW;;;rent-comacchio-mc-30.webp
+disponible;perforacion;Comacchio;MC-E 45;4300-4500 kg;;;;rent-comacchio-mc-e-45.webp
+disponible;perforacion;Comacchio;CPH;5635 kg;35,0 kW;;;rent-comacchio-cph.webp
+disponible;perforacion;Epiroc;FlexiROC T20 R;5600 kg;100 kW;;;rent-epiroc-flexiroc-t20-r.webp
+disponible;perforacion;Ripamonti;Birdie 517;;33 kW;;;rent-ripamonti-birdie-517.webp
+disponible;perforacion;Ripamonti;ED215S- 321;;;;;rent-ripamonti-ed215s-321.webp
+disponible;compresores;Atlas Copco;H23 STAGE V;4750 kg;232 kW;;;rent-atlas-copco-h23-stage-v.webp
+disponible;compresores;Atlas Copco;X AIR 750-25;;231 kW;;;rent-atlas-copco-x-air-750-25.webp
+disponible;compresores;Atlas Copco;X AIR 800-20;;231 kW;;;rent-atlas-copco-x-air-800-20.webp
+disponible;compresores;Atlas Copco;XAS 88-7;;33 kW;;;rent-atlas-copco-xas-88-7.webp
+disponible;compresores;Atlas Copco;XAS 188-14 PACE;;104 kW;;;rent-atlas-copco-xas-188-14-pace.webp
+disponible;compresores;Atlas Copco;XATS 138 KD;1300 kg;48,6 kW;;;rent-atlas-copco-xats-138-kd.webp
+disponible;compresores;Atlas Copco;XAVS 378 ST V;;187 kW;;;rent-atlas-copco-xavs-378-st-v.webp
+disponible;compresores;Atlas Copco;HILIGHT H6+;995 kg;2,7 kW;;;rent-atlas-copco-hilight-h6.webp
+disponible;compresores;Tewatt;TWT750D-21T;4500 kg;235 kW;;;rent-tewatt-twt750d-21t.webp
+disponible;compresores;Tewatt;TWT750D-21HW;4500 kg;235 kW;;;rent-tewatt-twt750d-21hw.webp
+disponible;compresores;Tewatt;TWT1150D-25T;7200 kg;373 kW;;;rent-tewatt-twt1150d-25t.webp
+disponible;inyeccion;Dai Pra;;950 kg;12,8 kW;;;rent-dai-pra.webp
+disponible;inyeccion;STA;5M³ + M4 T12S;1300 kg;;;;rent-sta-5m-m4-t12s.webp
+disponible;inyeccion;Tecniwell;TWG 11;2000 kg;;;;rent-tecniwell-twg-11.webp
+disponible;auxiliares;Pagani;TG 73 100 KN;;30,5 HP;;;rent-pagani-tg-73-100-kn.webp
+disponible;auxiliares;Euromecc;WSB44b AUT SC;820 kg;40.00 kVA;;;rent-euromecc-wsb44b-aut-sc.webp
+disponible;bombas;Beretta;TPX 180;1650 kg;18 kW;;;rent-beretta-tpx-180.webp
+disponible;bombas;Geomarc;;1780 kg;24 HP;;;rent-geomarc.webp
+disponible;excavadoras;Sany;SY50U;;29,1 kW;;;rent-sany-sy50u.webp
+disponible;excavadoras;Sany;SY80U;;53,7 kW;;;rent-sany-sy80u.webp
+disponible;excavadoras;Sany;SY155U;;78,5 kW;;;rent-sany-sy155u.webp
+disponible;gruas;Tekno GRC;CG 2040;;;;;rent-tekno-grc-cg-2040.webp
+disponible;gruas;Tekno GRC;TK30;;;;;rent-tekno-grc-tk30.webp
+disponible;gruas;Tekno GRC;TK35 T;;;;;rent-tekno-grc-tk35-t.webp
+disponible;gruas;Tekno GRC;TK40;;149 kW;;;rent-tekno-grc-tk40.webp
+disponible;gruas;Tekno GRC;TK40 HD;37 t;149 kW;;;rent-tekno-grc-tk40-hd.webp
+disponible;gruas;Tekno GRC;TK45 LS;;;;;rent-tekno-grc-tk45-ls.webp
+disponible;auxiliares;Kubota;KC300H-5;2750 kg;;;;rent-kubota-kc300h-5.webp

@@ -26,6 +26,15 @@
               "alt": "TEI Rock Drills logotipo"
             },
             {
+              "href": "/productos/cbd-drilling",
+              "text": "Herramientas de jet grouting: swivels, varillaje, portatoberas y adaptadores, incluido el Super Jet Monitor.",
+              "html": "Herramientas de jet grouting: swivels, varillaje, portatoberas y adaptadores, incluido el Super Jet Monitor.",
+              "image": "/assets/img/cbd-drilling.webp",
+              "width": 1000,
+              "height": 1000,
+              "alt": "CBD Drilling"
+            },
+            {
               "href": "/productos/marini",
               "html": "Maquinaria para cimentaciones y canteras. Vehículos de orugas, equipos de perforación y sierras de hilo con accesorios.",
               "text": "Maquinaria para cimentaciones y canteras. Vehículos de orugas, equipos de perforación y sierras de hilo con accesorios.",
@@ -63,11 +72,11 @@
             },
             {
               "href": "/productos/flexo-tekniikka",
-              "image": "/assets/img/flexo-tekniikka-1.webp",
-              "width": 527,
-              "height": 474,
+              "image": "/assets/img/flexo-tekniikka.webp",
+              "width": 1000,
+              "height": 1000,
               "text": "Flexo-Tekniikka es un fabricante nórdico de grupos hidráulicos (HPU) de alta calidad a medida para aplicaciones industriales y móviles…",
-              "alt": "Flexo-Tekniikka logotipo",
+              "alt": "Flexo-Tekniikka",
               "html": "Flexo-Tekniikka es un fabricante nórdico de grupos hidráulicos (HPU) de alta calidad a medida para aplicaciones industriales y móviles…"
             }
           ]
@@ -97,6 +106,15 @@
               "width": 1920,
               "height": 1920,
               "alt": "TEI Rock Drills logo"
+            },
+            {
+              "href": "/productos/cbd-drilling",
+              "text": "Jet grouting tools: swivels, rods, nozzle holders and adaptors, including the Super Jet Monitor.",
+              "html": "Jet grouting tools: swivels, rods, nozzle holders and adaptors, including the Super Jet Monitor.",
+              "image": "/assets/img/cbd-drilling.webp",
+              "width": 1000,
+              "height": 1000,
+              "alt": "CBD Drilling"
             },
             {
               "href": "/productos/marini",
@@ -136,11 +154,11 @@
             },
             {
               "href": "/productos/flexo-tekniikka",
-              "image": "/assets/img/flexo-tekniikka-1.webp",
-              "width": 527,
-              "height": 474,
+              "image": "/assets/img/flexo-tekniikka.webp",
+              "width": 1000,
+              "height": 1000,
               "text": "Flexo-Tekniikka is a Nordic manufacturer of high-quality hydraulic power packs (HPUs) tailored for industrial and mobile…",
-              "alt": "Flexo-Tekniikka logo",
+              "alt": "Flexo-Tekniikka",
               "html": "Flexo-Tekniikka is a Nordic manufacturer of high-quality hydraulic power packs (HPUs) tailored for industrial and mobile…"
             }
           ]

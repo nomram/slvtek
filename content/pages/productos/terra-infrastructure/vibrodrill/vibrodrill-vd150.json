@@ -15,6 +15,14 @@
       "blocks": [
         {
           "type": "image",
+          "src": "/assets/img/logo-terra-infrastructure.webp",
+          "alt": "Terra Infrastructure logotipo",
+          "href": "/productos/terra-infrastructure",
+          "width": 187,
+          "height": 128
+        },
+        {
+          "type": "image",
           "alt": "VibroDrill VD150",
           "width": 927,
           "height": 1043,
@@ -183,6 +191,14 @@
       "h1": "VibroDrill VD150",
       "description": "VibroDrill VD150 is the most powerful drilling system in the VibroDrill series.",
       "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/img/logo-terra-infrastructure.webp",
+          "alt": "Terra Infrastructure logo",
+          "href": "/productos/terra-infrastructure",
+          "width": 187,
+          "height": 128
+        },
         {
           "type": "image",
           "alt": "VibroDrill VD150",

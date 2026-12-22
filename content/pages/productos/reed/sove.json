@@ -15,6 +15,14 @@
       "blocks": [
         {
           "type": "image",
+          "src": "/assets/img/logo-reed.webp",
+          "alt": "REED logotipo",
+          "href": "/productos/reed",
+          "width": 364,
+          "height": 128
+        },
+        {
+          "type": "image",
           "alt": "REED SOVE",
           "width": 946,
           "height": 768,
@@ -72,6 +80,14 @@
       "h1": "REED SOVE",
       "description": "Professional, electrically driven machine for dry-mix shotcreting, for an even material flow and easy hydration. Perfect for repairs, rock reinforcement, tunnels…",
       "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/img/logo-reed.webp",
+          "alt": "REED logo",
+          "href": "/productos/reed",
+          "width": 364,
+          "height": 128
+        },
         {
           "type": "image",
           "alt": "REED SOVE",

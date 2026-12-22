@@ -1,0 +1,145 @@
+{
+  "path": "/productos/cbd-drilling/super-jet-monitor",
+  "updated": "2026-12-22",
+  "template": "product",
+  "order": 1,
+  "published": true,
+  "i18n": {
+    "es": {
+      "title": "Super Jet Monitor",
+      "h1": "Super Jet Monitor",
+      "description": "Super Jet Monitor de CBD Drilling: aumente el diámetro de jet grouting con la misma bomba y el mismo utillaje.",
+      "published": true,
+      "tags": [
+        "Super Jet",
+        "Super Jet Monitor",
+        "monitor",
+        "portatoberas",
+        "jet grouting",
+        "CBD Drilling"
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/img/logo-cbd-drilling.webp",
+          "alt": "CBD Drilling logotipo",
+          "href": "/productos/cbd-drilling",
+          "width": 271,
+          "height": 160
+        },
+        {
+          "type": "image",
+          "src": "/assets/img/cbd-super-jet.webp",
+          "width": 367,
+          "height": 275,
+          "alt": "Super Jet Monitor montado"
+        },
+        {
+          "type": "text",
+          "html": "El Super Jet Monitor de CBD Drilling es un monitor especializado que permite aumentar el diámetro de jet grouting utilizando la misma bomba y el mismo utillaje."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Dirige y aprovecha mejor la energía cinética de la lechada en la tobera",
+            "Según el fabricante, mejoras de rendimiento del 10 %, 15 % y hasta el 20 % frente a portatoberas estándar",
+            "Placa de desgaste sustituible"
+          ]
+        },
+        {
+          "type": "columns",
+          "ratio": "50-50",
+          "left": [
+            {
+              "type": "image",
+              "src": "/assets/img/cbd-super-jet-exploded.webp",
+              "width": 585,
+              "height": 678,
+              "alt": "Despiece del portatoberas Super Jet",
+              "maxWidth": 380
+            }
+          ],
+          "right": [
+            {
+              "type": "image",
+              "src": "/assets/img/cbd-maxi-nozzle.webp",
+              "width": 525,
+              "height": 499,
+              "alt": "Maxi Nozzle",
+              "maxWidth": 380
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Super Jet Monitor",
+      "h1": "Super Jet Monitor",
+      "description": "CBD Drilling Super Jet Monitor: increase the jet grouting diameter with the same pump and tooling.",
+      "published": true,
+      "tags": [
+        "Super Jet",
+        "Super Jet Monitor",
+        "monitor",
+        "nozzle holder",
+        "jet grouting",
+        "CBD Drilling"
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/img/logo-cbd-drilling.webp",
+          "alt": "CBD Drilling logo",
+          "href": "/productos/cbd-drilling",
+          "width": 271,
+          "height": 160
+        },
+        {
+          "type": "image",
+          "src": "/assets/img/cbd-super-jet.webp",
+          "width": 367,
+          "height": 275,
+          "alt": "Assembled Super Jet Monitor"
+        },
+        {
+          "type": "text",
+          "html": "The CBD Drilling Super Jet Monitor is a specialised monitor that lets you increase the jet grouting diameter while using the same pump and tooling."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Directs and makes more of the grout's kinetic energy at the nozzle",
+            "According to the manufacturer, efficiency gains of 10%, 15% and up to 20% over standard nozzle holders",
+            "Replaceable wear plate"
+          ]
+        },
+        {
+          "type": "columns",
+          "ratio": "50-50",
+          "left": [
+            {
+              "type": "image",
+              "src": "/assets/img/cbd-super-jet-exploded.webp",
+              "width": 585,
+              "height": 678,
+              "alt": "Exploded view of the Super Jet nozzle holder",
+              "maxWidth": 380
+            }
+          ],
+          "right": [
+            {
+              "type": "image",
+              "src": "/assets/img/cbd-maxi-nozzle.webp",
+              "width": 525,
+              "height": 499,
+              "alt": "Maxi Nozzle",
+              "maxWidth": 380
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

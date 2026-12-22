@@ -1,0 +1,276 @@
+{
+  "path": "/productos/cbd-drilling",
+  "updated": "2026-12-22",
+  "template": "brand",
+  "order": 2,
+  "published": true,
+  "logo": "/assets/img/logo-cbd-drilling.webp",
+  "i18n": {
+    "es": {
+      "title": "CBD Drilling",
+      "h1": "CBD Drilling",
+      "description": "Herramientas de jet grouting de CBD Drilling: swivels de aire y agua, varillaje, portatoberas (monitores) y adaptadores en Ø90 y Ø114 mm.",
+      "published": true,
+      "tags": [
+        "CBD Drilling",
+        "jet grouting",
+        "swivel",
+        "varillaje",
+        "portatoberas",
+        "monitor",
+        "adaptadores",
+        "Super Jet"
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/img/cbd-seals.webp",
+          "width": 700,
+          "height": 352,
+          "alt": "Toberas, juntas y repuestos de CBD Drilling"
+        },
+        {
+          "type": "text",
+          "html": "CBD Drilling fabrica equipos de jet grouting desde 1985: cabezas giratorias (swivels) de aire y agua, varillaje, portatoberas (monitores) y adaptadores."
+        },
+        {
+          "type": "text",
+          "html": "El jet grouting transforma el terreno in situ mediante la inyección dinámica de lechada de cemento a muy alta presión (hasta 400-500 bar), formando columnas continuas de suelo-cemento."
+        },
+        {
+          "type": "modules",
+          "layout": "cards",
+          "columns": 4,
+          "items": [
+            {
+              "title": "Swivels de aire y agua",
+              "image": "/assets/img/cbd-swivel.webp",
+              "alt": "Despiece de un swivel"
+            },
+            {
+              "title": "Varillaje de jet grouting",
+              "image": "/assets/img/cbd-rod.webp",
+              "alt": "Varilla de jet grouting",
+              "text": "Longitudes de 1000 a 3000 mm."
+            },
+            {
+              "title": "Portatoberas y adaptadores",
+              "image": "/assets/img/cbd-nozzle-holder.webp",
+              "alt": "Portatoberas"
+            },
+            {
+              "title": "Super Jet Monitor",
+              "image": "/assets/img/cbd-super-jet.webp",
+              "alt": "Super Jet Monitor",
+              "href": "/productos/cbd-drilling/super-jet-monitor"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Configuraciones"
+        },
+        {
+          "type": "table",
+          "header": false,
+          "align": "center",
+          "narrow": true,
+          "rows": [
+            [
+              "SD1 (T1)",
+              "Fluido simple: cemento"
+            ],
+            [
+              "SD2 (T2)",
+              "Fluido doble: aire + cemento"
+            ],
+            [
+              "Diámetros principales",
+              "Ø90 mm y Ø114 mm"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Datos de los swivels"
+        },
+        {
+          "type": "table",
+          "header": true,
+          "align": "center",
+          "rows": [
+            [
+              "Swivel",
+              "Fluido",
+              "Diámetro",
+              "Caudal y presión"
+            ],
+            [
+              "T.J 127.3",
+              "Lechada",
+              "90 mm",
+              "450 l/min, 550 bar"
+            ],
+            [
+              "T.A 127.3",
+              "Aire",
+              "90 mm",
+              "14.000 l/min, 25 bar"
+            ],
+            [
+              "T.J 130.3",
+              "Lechada",
+              "114 mm",
+              "700 l/min, 550 bar"
+            ],
+            [
+              "T.A 130.3",
+              "Aire",
+              "114 mm",
+              "19.000 l/min, 25 bar"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "html": "Las partes roscadas son de acero 42 CrMo4 nitrurado y las varillas van soldadas por fricción."
+        }
+      ]
+    },
+    "en": {
+      "title": "CBD Drilling",
+      "h1": "CBD Drilling",
+      "description": "CBD Drilling jet grouting tools: air and water swivels, rods, nozzle holders (monitors) and adaptors in Ø90 and Ø114 mm.",
+      "published": true,
+      "tags": [
+        "CBD Drilling",
+        "jet grouting",
+        "swivel",
+        "rods",
+        "nozzle holder",
+        "monitor",
+        "adaptors",
+        "Super Jet"
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/img/cbd-seals.webp",
+          "width": 700,
+          "height": 352,
+          "alt": "CBD Drilling nozzles, seals and spare parts"
+        },
+        {
+          "type": "text",
+          "html": "CBD Drilling has made jet grouting equipment since 1985: air and water swivels, rods, nozzle holders (monitors) and adaptors."
+        },
+        {
+          "type": "text",
+          "html": "Jet grouting transforms the ground in place by injecting cement grout at very high pressure (up to 400-500 bar), forming continuous soil-cement columns."
+        },
+        {
+          "type": "modules",
+          "layout": "cards",
+          "columns": 4,
+          "items": [
+            {
+              "title": "Air and water swivels",
+              "image": "/assets/img/cbd-swivel.webp",
+              "alt": "Exploded view of a swivel"
+            },
+            {
+              "title": "Jet grouting rods",
+              "image": "/assets/img/cbd-rod.webp",
+              "alt": "Jet grouting rod",
+              "text": "Lengths from 1000 to 3000 mm."
+            },
+            {
+              "title": "Nozzle holders and adaptors",
+              "image": "/assets/img/cbd-nozzle-holder.webp",
+              "alt": "Nozzle holder"
+            },
+            {
+              "title": "Super Jet Monitor",
+              "image": "/assets/img/cbd-super-jet.webp",
+              "alt": "Super Jet Monitor",
+              "href": "/productos/cbd-drilling/super-jet-monitor"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Configurations"
+        },
+        {
+          "type": "table",
+          "header": false,
+          "align": "center",
+          "narrow": true,
+          "rows": [
+            [
+              "SD1 (T1)",
+              "Single fluid: cement"
+            ],
+            [
+              "SD2 (T2)",
+              "Double fluid: air + cement"
+            ],
+            [
+              "Main diameters",
+              "Ø90 mm and Ø114 mm"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Swivel data"
+        },
+        {
+          "type": "table",
+          "header": true,
+          "align": "center",
+          "rows": [
+            [
+              "Swivel",
+              "Fluid",
+              "Diameter",
+              "Flow and pressure"
+            ],
+            [
+              "T.J 127.3",
+              "Grout",
+              "90 mm",
+              "450 l/min, 550 bar"
+            ],
+            [
+              "T.A 127.3",
+              "Air",
+              "90 mm",
+              "14,000 l/min, 25 bar"
+            ],
+            [
+              "T.J 130.3",
+              "Grout",
+              "114 mm",
+              "700 l/min, 550 bar"
+            ],
+            [
+              "T.A 130.3",
+              "Air",
+              "114 mm",
+              "19,000 l/min, 25 bar"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "html": "Threaded parts are nitrided 42 CrMo4 steel and the rods are friction-welded."
+        }
+      ]
+    }
+  }
+}

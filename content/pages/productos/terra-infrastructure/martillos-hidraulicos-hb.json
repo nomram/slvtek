@@ -15,6 +15,14 @@
       "blocks": [
         {
           "type": "image",
+          "src": "/assets/img/logo-terra-infrastructure.webp",
+          "alt": "Terra Infrastructure logotipo",
+          "href": "/productos/terra-infrastructure",
+          "width": 187,
+          "height": 128
+        },
+        {
+          "type": "image",
           "alt": "Martillos perforadores hidráulicos (HB)",
           "width": 744,
           "height": 502,
@@ -342,6 +350,14 @@
       "h1": "Hydraulic drifters (HB)",
       "description": "The HB series are powerful and compact hydraulic drills, designed to deliver optimal performance in all ground conditions.",
       "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/img/logo-terra-infrastructure.webp",
+          "alt": "Terra Infrastructure logo",
+          "href": "/productos/terra-infrastructure",
+          "width": 187,
+          "height": 128
+        },
         {
           "type": "image",
           "alt": "Hydraulic drifters (HB)",

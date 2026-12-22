@@ -31,6 +31,15 @@
               "alt": "TEI Rock Drills logotipo"
             },
             {
+              "href": "/productos/cbd-drilling",
+              "text": "Herramientas de jet grouting: swivels, varillaje, portatoberas y adaptadores, incluido el Super Jet Monitor.",
+              "html": "Herramientas de jet grouting: swivels, varillaje, portatoberas y adaptadores, incluido el Super Jet Monitor.",
+              "image": "/assets/img/cbd-drilling.webp",
+              "width": 1000,
+              "height": 1000,
+              "alt": "CBD Drilling"
+            },
+            {
               "href": "/productos/marini",
               "html": "Maquinaria especial para cimentaciones, canteras, vehículos de orugas, equipos de perforación y sierras de hilo con accesorios.",
               "text": "Maquinaria especial para cimentaciones, canteras, vehículos de orugas, equipos de perforación y sierras de hilo con accesorios.",
@@ -86,7 +95,8 @@
             "equipos de perforación",
             "sierras de hilo",
             "cemento expansivo",
-            "estabilización de taludes"
+            "estabilización de taludes",
+            "jet grouting"
           ]
         },
         {
@@ -140,6 +150,15 @@
               "width": 1920,
               "height": 1920,
               "alt": "TEI Rock Drills logo"
+            },
+            {
+              "href": "/productos/cbd-drilling",
+              "text": "Jet grouting tools: swivels, rods, nozzle holders and adaptors, including the Super Jet Monitor.",
+              "html": "Jet grouting tools: swivels, rods, nozzle holders and adaptors, including the Super Jet Monitor.",
+              "image": "/assets/img/cbd-drilling.webp",
+              "width": 1000,
+              "height": 1000,
+              "alt": "CBD Drilling"
             },
             {
               "href": "/productos/marini",
@@ -197,7 +216,8 @@
             "drilling rigs",
             "wire saws",
             "non-explosive rock splitting",
-            "slope stabilisation"
+            "slope stabilisation",
+            "jet grouting"
           ]
         },
         {

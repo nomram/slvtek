@@ -10,6 +10,7 @@ import crypto from "node:crypto";
 import { renderDocument, renderNotFound, esc, flatBlocks } from "./lib/render.mjs";
 import { applyBasePath } from "./lib/apply-base.mjs";
 import { isHidden, visibleAncestor } from "./lib/visibility.mjs";
+import { decodeCsv, readEquipment } from "./lib/equipment.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const args = process.argv.slice(2);
@@ -206,9 +207,15 @@ const trOf = (p, lang) => {
 const YT_SRC = path.join(ROOT, "assets-src/yt");
 const ytThumbs = new Set(exists(YT_SRC) ? fs.readdirSync(YT_SRC).filter((f) => f.endsWith(".webp")).map((f) => f.slice(0, -5)) : []);
 
+// used machinery: a CSV file next to the pages, editable in Excel
+const equipment = Object.fromEntries(["used", "rental"].map((list) => {
+  const file = path.join(ROOT, `content/equipment/${list}.csv`);
+  return [list, exists(file) ? readEquipment(decodeCsv(fs.readFileSync(file)), (m) => console.warn(`! ${list}.csv ${m}`)) : []];
+}));
+
 function makeCtx(lang) {
   return {
-    site: siteForBuild, lang, defaultLang, ui: uiFor(lang),
+    site: siteForBuild, lang, defaultLang, ui: uiFor(lang), equipment,
     pages,
     url: (p, l = lang) => urlFor(p, l),
     abs: (u) => origin + u,
@@ -252,6 +259,7 @@ const indexText = (t) => flatBlocks(t.blocks).flatMap((b) => {
   if (b.type === "modules") return (b.items || []).map((i) => [i.title, i.text, ...(i.bullets || [])].filter(Boolean).join(" "));
   if (b.type === "table") return (b.rows || []).map((r) => r.join(" "));
   if (b.type === "cta") return [b.title, b.text].filter(Boolean);
+  if (b.type === "equipment") return (equipment[b.list || "used"] || []).filter((m) => m.status !== "hidden").map((m) => `${m.maker} ${m.model} ${m.model.replace(/[- ]/g, "")} ${m.year}`);
   return [];
 }).join(" ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 
@@ -331,7 +339,7 @@ if (adminPath && exists(path.join(ROOT, "admin"))) {
   fs.copyFileSync(cssSrc, path.join(adminOut, "site.css"));
   // what the visual editor needs to draw images / documents exactly like the built site
   fs.writeFileSync(path.join(adminOut, "manifest.json"), JSON.stringify({
-    images: Object.fromEntries(imageInfo),
+    images: Object.fromEntries(imageInfo), equipment,
     docs: Object.fromEntries([...fileSizes].filter(([h]) => /\.pdf$/i.test(h)).map(([h, size]) => [h, { size, ...(docInfoMap.get(h) || {}) }]))
   }));
 }

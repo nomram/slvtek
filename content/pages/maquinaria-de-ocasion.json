@@ -1,0 +1,73 @@
+{
+  "path": "/maquinaria-de-ocasion",
+  "updated": "2026-12-22",
+  "template": "page",
+  "order": 2,
+  "published": true,
+  "i18n": {
+    "es": {
+      "title": "Maquinaria de ocasión",
+      "navTitle": "Ocasión",
+      "h1": "Maquinaria de ocasión",
+      "description": "Equipos de perforación y pilotaje de segunda mano: año, horas de trabajo y barra Kelly de cada máquina disponible.",
+      "published": true,
+      "tags": [
+        "segunda mano",
+        "maquinaria usada",
+        "ocasión",
+        "pilotadora",
+        "equipo de pilotes",
+        "gran diámetro"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "html": "Equipos de perforación para pilotes de gran diámetro, de segunda mano. Pídanos disponibilidad, precio y más fotos de la máquina que le interese."
+        },
+        {
+          "type": "equipment",
+          "list": "used"
+        },
+        {
+          "type": "cta",
+          "title": "¿Busca otro modelo?",
+          "text": "Díganos qué necesita y lo buscamos para usted.",
+          "button": "Contáctenos",
+          "href": "/contacto"
+        }
+      ]
+    },
+    "en": {
+      "title": "Pre-owned machinery",
+      "navTitle": "Pre-owned",
+      "h1": "Pre-owned machinery",
+      "description": "Second-hand drilling and piling rigs: year, working hours and Kelly bar for each available machine.",
+      "published": true,
+      "tags": [
+        "second hand",
+        "used machinery",
+        "pre-owned",
+        "piling rig",
+        "rotary rig",
+        "large diameter"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "html": "Second-hand drilling rigs for large-diameter piles. Ask us for availability, price and more photos of the machine you are interested in."
+        },
+        {
+          "type": "equipment",
+          "list": "used"
+        },
+        {
+          "type": "cta",
+          "title": "Looking for another model?",
+          "text": "Tell us what you need and we will look for it.",
+          "button": "Contact us",
+          "href": "/contacto"
+        }
+      ]
+    }
+  }
+}

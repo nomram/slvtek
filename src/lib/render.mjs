@@ -347,6 +347,43 @@ function renderCarousel(ctx, items, o = {}) {
     `<div class="carousel__dots">${dots}</div></section>`;
 }
 
+// Used machinery, one card per row of content/equipment/used.csv (see src/lib/equipment.mjs)
+function renderEquipment(ctx, b) {
+  const u = ctx.ui;
+  const rank = { available: 0, reserved: 1, sold: 2 };
+  const list = ((ctx.equipment || {})[b.list || "used"] || []).filter((m) => m.status !== "hidden").sort((x, y) => rank[x.status] - rank[y.status]);
+  if (!list.length) return `<p class="equip__none">${esc(u.eq_none || "")}</p>`;
+  const comma = (v) => (ctx.lang === "es" ? v : String(v || "").replace(/(\d),(\d)/g, "$1.$2"));
+  const number = (v) => {
+    const approx = v.startsWith("~"), raw = approx ? v.slice(1) : v;
+    const n = /^\d+$/.test(raw) ? Number(raw).toLocaleString(ctx.lang === "es" ? "es-ES" : "en-GB", { useGrouping: "always" }) : raw;
+    return approx ? `${u.eq_approx || "approx."} ${n}` : n;
+  };
+  const card = (m, lvl) => {
+    const name = [m.maker, m.model].filter(Boolean).join(" ");
+    const src = m.photo ? `/assets/img/${m.photo}` : "";
+    const media = src && ctx.image(src)
+      ? imgTag(ctx, src, name, { cls: "module__img", sizes: "(min-width: 900px) 390px, 100vw" })
+      : `<span class="equip__nophoto">${esc(u.eq_photo || "")}</span>`;
+    const spec = [[u.eq_year, m.year], [u.eq_hours, m.hours ? number(m.hours) : ""], [u.eq_kelly, comma(m.kelly)], [u.eq_weight, comma(m.weight)], [u.eq_power, comma(m.power)]]
+      .filter(([, v]) => v).map(([k, v]) => `<div><dt>${esc(k || "")}</dt><dd>${esc(v)}</dd></div>`).join("");
+    const note = m.note[ctx.lang] || "";
+    const badge = m.status === "available" ? "" : `<span class="equip__badge equip__badge--${m.status}">${esc(m.status === "sold" ? u.eq_sold : u.eq_reserved)}</span>`;
+    const ask = m.status === "sold" ? "" : `<a class="btn btn--sm" href="${esc(localizeHref(ctx, "/contacto") + "?produkt=" + encodeURIComponent(m.year ? `${name} (${m.year})` : `${name} (${u.eq_rent_subject || ""})`) + "#offert")}">${esc(u.eq_enquire || "")}${ICON.arrow}</a>`;
+    return `<li class="module equip equip--${m.status}"><span class="module__media">${media}${badge}</span><div class="module__body">` +
+      `<h${lvl} class="module__title">${esc(name)}</h${lvl}><dl class="equip__spec">${spec}</dl>` +
+      (note ? `<p class="module__text">${esc(note)}</p>` : "") + (ask ? `<div class="module__actions">${ask}</div>` : "") + "</div></li>";
+  };
+  const grid = (items, cols, lvl, extra = "") => `<ul class="modules modules--cards equip-list${extra}" style="--cols:${cols}">${items.map((m) => card(m, lvl)).join("")}</ul>`;
+  const groups = [...new Set(list.map((m) => m.category).filter(Boolean))];
+  if (groups.length < 2) return grid(list, 3, 2);
+  // several categories (the rental fleet): jump links, then one section per category with smaller cards
+  const label = (c) => u[`eq_cat_${c}`] || c;
+  const jump = groups.map((c) => `<li><a href="#cat-${esc(c)}">${esc(label(c))} <span>${list.filter((m) => m.category === c).length}</span></a></li>`).join("");
+  const sections = groups.map((c) => `<section class="equip-group" id="cat-${esc(c)}"><h2>${esc(label(c))}</h2>${grid(list.filter((m) => m.category === c), 4, 3, " equip-list--cut")}</section>`).join("");
+  return `<div class="equip-catalogue"><ul class="equip-jump">${jump}</ul>${sections}</div>`;
+}
+
 // Quote request form. Works without any third party: with no endpoint configured it opens the visitor's own
 // e-mail program with the filled-in text. With site.quoteForm.endpoint set, site.js posts it there instead.
 function renderQuote(ctx) {
@@ -423,6 +460,7 @@ function renderBlockInner(ctx, b) {
     case "columns": return renderColumns(ctx, b);
     case "social": return renderSocial(ctx);
     case "quote": return renderQuote(ctx);
+    case "equipment": return renderEquipment(ctx, b);
     case "carousel": return renderCarousel(ctx, b.items, b);
     case "modules": return renderModules(ctx, b);
     case "chips": return renderChips(ctx, b);

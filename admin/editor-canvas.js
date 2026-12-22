@@ -48,7 +48,7 @@ function buildCtx(lang) {
     image: (src) => (state.pending.has(src) ? null : mf.images[src] || null),
     fileSize: (h) => (mf.docs[h] && mf.docs[h].size) || null,
     docInfo: (h) => mf.docs[h] || null,
-    edit: true, editLabels: labels
+    edit: true, editLabels: labels, equipment: mf.equipment
   };
 }
 

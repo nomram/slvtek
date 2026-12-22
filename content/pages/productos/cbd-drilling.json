@@ -25,8 +25,8 @@
         {
           "type": "image",
           "src": "/assets/img/cbd-seals.webp",
-          "width": 700,
-          "height": 352,
+          "width": 627,
+          "height": 314,
           "alt": "Toberas, juntas y repuestos de CBD Drilling"
         },
         {
@@ -45,7 +45,7 @@
             {
               "title": "Swivels de aire y agua",
               "image": "/assets/img/cbd-swivel.webp",
-              "alt": "Despiece de un swivel"
+              "alt": "Swivel de CBD Drilling"
             },
             {
               "title": "Varillaje de jet grouting",
@@ -158,8 +158,8 @@
         {
           "type": "image",
           "src": "/assets/img/cbd-seals.webp",
-          "width": 700,
-          "height": 352,
+          "width": 627,
+          "height": 314,
           "alt": "CBD Drilling nozzles, seals and spare parts"
         },
         {
@@ -178,7 +178,7 @@
             {
               "title": "Air and water swivels",
               "image": "/assets/img/cbd-swivel.webp",
-              "alt": "Exploded view of a swivel"
+              "alt": "CBD Drilling swivel"
             },
             {
               "title": "Jet grouting rods",

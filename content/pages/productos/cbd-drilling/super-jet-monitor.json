@@ -30,8 +30,8 @@
         {
           "type": "image",
           "src": "/assets/img/cbd-super-jet.webp",
-          "width": 367,
-          "height": 275,
+          "width": 734,
+          "height": 550,
           "alt": "Super Jet Monitor montado"
         },
         {
@@ -54,8 +54,8 @@
             {
               "type": "image",
               "src": "/assets/img/cbd-super-jet-exploded.webp",
-              "width": 585,
-              "height": 678,
+              "width": 1170,
+              "height": 1356,
               "alt": "Despiece del portatoberas Super Jet",
               "maxWidth": 380
             }
@@ -64,8 +64,8 @@
             {
               "type": "image",
               "src": "/assets/img/cbd-maxi-nozzle.webp",
-              "width": 525,
-              "height": 499,
+              "width": 1050,
+              "height": 998,
               "alt": "Maxi Nozzle",
               "maxWidth": 380
             }
@@ -98,8 +98,8 @@
         {
           "type": "image",
           "src": "/assets/img/cbd-super-jet.webp",
-          "width": 367,
-          "height": 275,
+          "width": 734,
+          "height": 550,
           "alt": "Assembled Super Jet Monitor"
         },
         {
@@ -122,8 +122,8 @@
             {
               "type": "image",
               "src": "/assets/img/cbd-super-jet-exploded.webp",
-              "width": 585,
-              "height": 678,
+              "width": 1170,
+              "height": 1356,
               "alt": "Exploded view of the Super Jet nozzle holder",
               "maxWidth": 380
             }
@@ -132,8 +132,8 @@
             {
               "type": "image",
               "src": "/assets/img/cbd-maxi-nozzle.webp",
-              "width": 525,
-              "height": 499,
+              "width": 1050,
+              "height": 998,
               "alt": "Maxi Nozzle",
               "maxWidth": 380
             }
